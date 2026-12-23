@@ -1,0 +1,98 @@
+{% extends 'base.html.twig' %}
+
+{% set email = 'n.mathijsen1@gmail.com' %}
+
+{% block title %}Nino Mathijsen | Backend developer in Maastricht{% endblock %}
+
+{% block meta_description %}Nino Mathijsen, backend developer in Maastricht. PHP, Symfony, Docker en Linux.{% endblock %}
+
+{% block body %}
+    <header>
+        <h1>Nino Mathijsen</h1>
+        <p>Ik ben backend developer in Maastricht. Ik werk met PHP en Symfony, en beheer graag zelf de servers waar mijn
+            code op draait.</p>
+        <p>Ik zoek een baan als backend developer, met ruimte om te groeien richting DevOps.</p>
+        <ul class="links">
+            <li><a href="mailto:{{ email }}">{{ email }}</a></li>
+            <li><a href="https://github.com/finding-nino">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/nino-mathijsen/">LinkedIn</a></li>
+            {#            <li><a href="#"><mark>Cv (pdf)</mark></a></li> #}
+        </ul>
+    </header>
+
+    <main>
+        <section id="projecten">
+            <h2>Projecten</h2>
+            <div>
+
+                <article>
+                    <h3>Deze site en de server eronder</h3>
+                    <p class="tech">Symfony, PostgreSQL, Docker, Caddy, Ubuntu</p>
+                    <p>Ik wilde een site niet alleen bouwen, maar ook zelf online zetten en beheren. Daarom draait dit
+                        portfolio op een VPS die ik zelf heb ingericht.</p>
+                    <dl>
+                        <dt>Applicatie</dt>
+                        <dd>Symfony met PHP-FPM. De projecten komen uit een PostgreSQL-database.</dd>
+                        <dt>Webserver</dt>
+                        <dd>Caddy ontvangt het verkeer en regelt de HTTPS-certificaten.</dd>
+                        <dt>Database</dt>
+                        <dd>Draait in een eigen container en is niet bereikbaar vanaf het internet.</dd>
+                        <dt>Beveiliging</dt>
+                        <dd>Inloggen kan alleen met een SSH-key. Verder gebruik ik een firewall, fail2ban en
+                            automatische updates.
+                        </dd>
+                        <dt>Deployen</dt>
+                        <dd>Ik bouw Docker-images op mijn laptop en haal ze op de server binnen. Dat is nu nog handwerk.
+                            Een pipeline is de volgende stap.
+                        </dd>
+                    </dl>
+
+                </article>
+
+                <article>
+                    <h3>Homelab op een Raspberry Pi</h3>
+                    <p class="tech">Raspberry Pi 5, Docker, Pi-hole, Tailscale</p>
+                    <p>Thuis draait Pi-hole voor mijn hele netwerk. Het blokkeert advertenties en deelt de IP-adressen
+                        uit. Ik heb het verhuisd van een gewone installatie naar Docker, zodat de configuratie in één
+                        bestand staat en ik het makkelijk opnieuw kan opzetten.</p>
+                    <p>De Pi en mijn VPS zijn verbonden via Tailscale. Daardoor hoef ik thuis geen poorten open te
+                        zetten.</p>
+                </article>
+
+                <article>
+                    <h3>Hierna</h3>
+                    <p>Een pipeline die nieuwe versies automatisch bouwt en online zet. Daarna een kleine statuschecker
+                        in Go, om de taal te leren.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="achtergrond">
+            <h2>Achtergrond</h2>
+            <div>
+                <p>Voordat ik ging programmeren, werkte ik jaren in een callcenter. Daar leerde ik doorvragen tot het
+                    probleem duidelijk is, en dingen uitleggen zonder vaktaal.</p>
+                <dl>
+                    <dt>2026 feb - dec</dt>
+                    <dd>Stage bij 4BIS Innovations. Stage bij 4BIS Innovations. Ik bouwde vooral backends in Symfony,
+                        waaronder tools die DNS, SSL en mailinstellingen (SPF, DKIM en DMARC) controleren. Daarnaast
+                        werkte ik met API's en maakte ik nieuwe pagina's voor websites, deels in React.
+                    </dd>
+                    <dt>2024 – 2026</dt>
+                    <dd>MBO 4 Software Development, Vista College. Geslaagd in december 2026.</dd>
+                </dl>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <div>
+                <p>Heb je een vacature of wil je kennismaken? Mail me op <a href="mailto:{{ email }}">{{ email }}</a>.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>Nino Mathijsen, Maastricht</footer>
+{% endblock %}

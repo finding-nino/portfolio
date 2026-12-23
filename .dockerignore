@@ -1,0 +1,10 @@
+.git
+.idea
+.DS_Store
+node_modules
+vendor
+var
+public/build
+.env.local
+.env.*.local
+CLAUDE.md
