@@ -55,7 +55,7 @@ article {
 }
 article + article { margin-top: 1.5rem; }
 .tech { color: var(--muted); font-size: .9375rem; margin: .25rem 0 1rem; }
-
+article > :last-child { margin-bottom: 0; }
 /* Lijst met onderdeel en uitleg */
 dl { display: grid; grid-template-columns: 8rem 1fr; gap: .75rem 1.5rem; margin: 1.5rem 0; }
 dt { font-weight: 600; }
