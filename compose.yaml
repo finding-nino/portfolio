@@ -1,5 +1,6 @@
 services:
   web:
+    image: ghcr.io/finding-nino/portfolio-web:latest
     build:
       context: .
       target: web
@@ -8,6 +9,7 @@ services:
       - php
 
   php:
+    image: ghcr.io/finding-nino/portfolio-php:latest
     build:
       context: .
       target: app
